@@ -7,3 +7,4 @@ sktime
 scikit-learn
 statsmodels
 openpyxl
+seaborn
